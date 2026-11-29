@@ -557,6 +557,10 @@
 * [MMdnn](https://github.com/Microsoft/MMdnn) -  A set of tools to help users inter-operate among different deep learning frameworks.
 * [treelite](https://github.com/dmlc/treelite) - Universal model exchange and serialization format for decision tree forests.
 
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
+
 ## Contributing
 Contributions are welcome! :sunglasses: </br>
 Read the <a href=https://github.com/krzjoa/awesome-python-datascience/blob/master/CONTRIBUTING.md>contribution guideline</a>.
