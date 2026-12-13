@@ -507,6 +507,7 @@
 * [envd](https://github.com/tensorchord/envd) - 🏕️ machine learning development environment for data science and AI/ML engineering teams.
 * [Sacred](https://github.com/IDSIA/sacred) - A tool to help you configure, organize, log, and reproduce experiments.
 * [Ax](https://github.com/facebook/Ax) - Adaptive Experimentation Platform. <img height="20" src="img/sklearn_big.png" alt="sklearn">
+* [ztxexp](https://github.com/ztxtech/ztxexp) - Run parameter sweeps, skip successful configurations using local JSON records, and compare results in pandas.
 
 ## Data Validation
 * [great_expectations](https://github.com/great-expectations/great_expectations) - Always know what to expect from your data.
