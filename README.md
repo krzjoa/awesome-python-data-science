@@ -508,6 +508,7 @@
 * [envd](https://github.com/tensorchord/envd) - 🏕️ machine learning development environment for data science and AI/ML engineering teams.
 * [Sacred](https://github.com/IDSIA/sacred) - A tool to help you configure, organize, log, and reproduce experiments.
 * [Ax](https://github.com/facebook/Ax) - Adaptive Experimentation Platform. <img height="20" src="img/sklearn_big.png" alt="sklearn">
+* [SciForge](https://github.com/shobhitvats/sciforge) - Local-first reproducible scientific computing workbench for tabular ML, parameter sweeps, and cryptographic Workflow Run RO-Crate provenance (Apache-2.0). <img height="20" src="img/sklearn_big.png" alt="sklearn">
 
 ## Data Validation
 * [great_expectations](https://github.com/great-expectations/great_expectations) - Always know what to expect from your data.
