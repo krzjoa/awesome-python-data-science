@@ -481,6 +481,7 @@
 * [Prodmodel](https://github.com/prodmodel/prodmodel) - Build system for data science pipelines.
 * [dopanda](https://github.com/dovpanda-dev/dovpanda) -  Hints and tips for using pandas in an analysis environment. <img height="20" src="img/pandas_big.png" alt="pandas compatible">
 * [Hamilton](https://github.com/DAGWorks-Inc/hamilton) - A microframework for dataframe generation that applies Directed Acyclic Graphs specified by a flow of lazily evaluated Python functions.
+* [ats-jobs-salary-normalizer](https://github.com/devtino2605/ats-jobs-salary-normalizer) - Zero-dependency Python toolkit for parsing and normalizing multi-currency compensation ranges from Greenhouse, Lever, and Ashby job feeds into annual USD records.
 
 ### Data-centric AI
 * [cleanlab](https://github.com/cleanlab/cleanlab) - The standard data-centric AI package for data quality and machine learning with messy, real-world data and labels.
