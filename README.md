@@ -447,7 +447,7 @@
 * [weightedcalcs](https://github.com/jsvine/weightedcalcs) - A pandas-based utility to calculate weighted means, medians, distributions, standard deviations, and more.
 * [scikit-posthocs](https://github.com/maximtrp/scikit-posthocs) - Pairwise Multiple Comparisons Post-hoc Tests.
 * [Alphalens](https://github.com/quantopian/alphalens) - Performance analysis of predictive (alpha) stock factors.
-
+* [snpdenspy](https://github.com/acruzgarcia/snpdenspy) - Semi-nonparametric probability density estimation using Hermite polynomial expansions, with analytical CDF and moments, flexible distribution fitting and efficient random sampling through a SciPy-compatible interface.
 
 ## Data Manipulation
 
