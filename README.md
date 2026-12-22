@@ -516,6 +516,7 @@
 * [evidently](https://github.com/evidentlyai/evidently) - Evaluate and monitor ML models from validation to production.
 * [TensorFlow Data Validation](https://github.com/tensorflow/data-validation) - Library for exploring and validating machine learning data.
 * [DataComPy](https://github.com/capitalone/datacompy)- A library to compare Pandas, Polars, and Spark data frames. It provides stats and lets users adjust for match accuracy.
+* [datagrade](https://github.com/ohalukdemirhan/datagrade) - Scores a pandas or Polars data frame on the ISO/IEC 25012 data quality model, without a schema or data dictionary. <img height="20" src="img/pandas_big.png" alt="pandas compatible">
 
 ## Evaluation
 * [recmetrics](https://github.com/statisticianinstilettos/recmetrics) - Library of useful metrics and plots for evaluating recommender systems.
