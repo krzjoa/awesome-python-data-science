@@ -551,6 +551,7 @@
 * [cirq](https://github.com/quantumlib/Cirq) - A python framework for creating, editing, and invoking Noisy Intermediate Scale Quantum (NISQ) circuits.
 * [PennyLane](https://github.com/XanaduAI/pennylane) - Quantum machine learning, automatic differentiation, and optimization of hybrid quantum-classical computations.
 * [QML](https://github.com/qmlcode/qml) - A Python Toolkit for Quantum Machine Learning.
+* * [QForge](https://github.com/nazeeh111/QForge) - Compiler for signed fixed-point nonlinear functions that emits reversible quantum circuits, OpenQASM 3, and checkable certificates.
 
 ## Conversion
 * [sklearn-porter](https://github.com/nok/sklearn-porter) - Transpile trained scikit-learn estimators to C, Java, JavaScript, and others.
