@@ -17,6 +17,9 @@
 > Probably the best curated list of data science software in Python
 
 ## Contents
+
+Search this list's GitHub repos and filter them by language or last update on [Browse Awesome](https://browseawesome.com/lists/awesome-python-data-science/).
+
 - [Contents](#contents)
 - [Machine Learning](#machine-learning)
 	- [General Purpose Machine Learning](#general-purpose-machine-learning)
