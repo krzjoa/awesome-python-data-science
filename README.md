@@ -212,6 +212,7 @@
 * [Augmentor](https://github.com/mdbloice/Augmentor) - Image augmentation library in Python for machine learning.
 * [albumentations](https://github.com/albu/albumentations) - Fast image augmentation library and easy-to-use wrapper around other libraries.
 * [LAVIS](https://github.com/salesforce/LAVIS) - A One-stop Library for Language-Vision Intelligence.
+* [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Apache-2.0 Python document layout analysis and reading-order detection library (25 classes, ONNX Runtime / OpenVINO / PaddlePaddle, `pip install pp-doclayoutv4`) for PDF and OCR pipelines.
 
 ## Time Series
 * [sktime](https://github.com/alan-turing-institute/sktime) - A unified framework for machine learning with time series. <img height="20" src="img/sklearn_big.png" alt="sklearn">
