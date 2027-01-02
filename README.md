@@ -541,6 +541,7 @@
 * [Selenium](https://selenium-python.readthedocs.io/installation.html#introduction): Use Selenium Python API to access all functionalities of Selenium WebDriver in an intuitive way like a real user.
 * [Pattern](https://github.com/clips/pattern): High level scraping for well-establish websites such as Google, Twitter, and Wikipedia. Also has NLP, machine learning algorithms, and visualization
 * [twitterscraper](https://github.com/taspinar/twitterscraper): Efficient library to scrape Twitter
+* [Sumlator](https://github.com/sumlator/sumlator-python): Zero-dependency Python SDK (`pip install sumlator`) and 44 CC BY 4.0 Parquet/CSV datasets (Zenodo DOI 10.5281/zenodo.25889301) for querying 19.5M+ multi-source website rankings (9 sources & 238 countries), 9.0M+ deep-crawled raw web stacks (50,000+ tracked technologies), bulk CSV enrichment, and live security audits with zero authentication.
 
 ## Spatial Analysis
 * [GeoPandas](https://github.com/geopandas/geopandas) - Python tools for geographic data. <img height="20" src="img/pandas_big.png" alt="pandas compatible">
